@@ -1,0 +1,4 @@
+interface:
+  display_name: "SI Drawing Rename"
+  short_description: "Recover formal SI drawing names from scanned PDFs and batch rename safely."
+  default_prompt: "Match scanned SI drawing PDFs to their original filenames in the PDF subfolders, preview the mapping, and apply the rename only after the mapping is clean."
